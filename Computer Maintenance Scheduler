@@ -469,7 +469,7 @@ function displayTasks(){
         taskList.innerHTML = header + '<div class="empty-state">No tasks scheduled.<br>Add your first maintenance task above!</div>';
         taskCount.textContent = "0";
         return;
-    }
+    } 
     
     taskList.innerHTML = header;
     schedules.sort((a,b) => new Date(a.date + "T" + a.time) - new Date(b.date + "T" + b.time));
